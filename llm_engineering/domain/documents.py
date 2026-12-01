@@ -6,7 +6,7 @@ from chapter_03_practice.db.nosql import NoSQLBaseDocument
 from llm_engineering.domain.types import DataCategory
 
 
-class User_document(NoSQLBaseDocument):
+class UserDocument(NoSQLBaseDocument):
   first_name: str
   last_name: str
 
