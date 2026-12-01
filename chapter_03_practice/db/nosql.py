@@ -2,7 +2,7 @@ import uuid
 from abc import ABC
 from typing import Generic, Self, TypeVar
 
-from loguru import logger
+from loguru import logger  # pyright: ignore[reportMissingImports]
 from pydantic import UUID4, BaseModel, Field
 from pymongo import errors
 
